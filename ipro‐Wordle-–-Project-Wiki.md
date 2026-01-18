@@ -62,10 +62,10 @@ The Wiki is organized as follows:
 
 - **Home** – project overview and navigation (this page)
 - **Incremental Development** – Skateboard → Car explanation
-- **Week 1 – Console Game** – foundation and logic
-- **Week 2 – Web Preparation** – Javalin integration
-- **Week 3 – Browser Version** – playable web game
-- **Week 4 – Polishing & Deployment** – final improvements
+- **Week 1 – Console Game** – foundation and logic (🛹 **playable terminal**)
+- **Week 2 – Web Preparation** – Javalin integration (🚲 **basic web gameplay**)
+- **Week 3 – Browser Version** – playable web game (🏍️ **full gameplay**)
+- **Week 4 – Polishing & Deployment** – final improvements (🚗 **enhanced experience**)
 
 ---
 
