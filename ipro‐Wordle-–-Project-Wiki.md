@@ -1,6 +1,9 @@
 ipro-Wordle is a simplified **Wordle game implemented in Java**.
 
-The project follows an **incremental development approach**:
+The project follows an **incremental delivery approach based on Henrik Kniberg’s
+interpretation of MVP**, focusing on delivering the **earliest usable version of the
+product** rather than incomplete technical components.
+
 1. Start with a fully playable **console version**
 2. Reuse the same game logic in a **web application**
 3. Improve usability and presentation step by step
@@ -14,7 +17,9 @@ The focus is on:
 
 ## Development Methodology
 
-This project follows the **Incremental Delivery / Skateboard Model**:
+This project follows the **Incremental Delivery / Skateboard Model**, where each
+increment represents a **simpler but fully usable version of the product**.
+
 
 - 🛹 **Skateboard** – playable terminal version  
 - 🚲 **Bicycle** – backend + frontend communication  
