@@ -1,3 +1,5 @@
+# ipro-Wordle – Project Wiki
+
 ipro-Wordle is a simplified **Wordle game implemented in Java**.
 
 The project follows an **incremental delivery approach based on Henrik Kniberg’s
@@ -18,13 +20,13 @@ The focus is on:
 ## Development Methodology
 
 This project follows the **Incremental Delivery / Skateboard Model**, where each
-increment represents a **simpler but fully usable version of the product**.
-
+increment represents a **simpler, fully usable version of the complete product**.
 
 - 🛹 **Skateboard** – playable terminal version  
-- 🚲 **Bicycle** – backend + frontend communication  
-- 🏍️ **Motorcycle** – playable browser version  
-- 🚗 **Car** – polishing, improvements, optional deployment  
+- 🛴 **Scooter** – minimal playable web version (basic interaction)  
+- 🚲 **Bicycle** – full web gameplay (HTML, CSS, JavaScript)  
+- 🏍️ **Motorcycle** – improved usability and interaction  
+- 🚗 **Car** – polishing, enhancements, optional deployment  
 
 Each step produces a **working and demonstrable result**.
 
@@ -32,24 +34,26 @@ Each step produces a **working and demonstrable result**.
 
 ## Project Tracking
 
-Project progress is managed using **GitHub Issues**, where each week represents one incremental milestone.
+Project progress is managed using **GitHub Issues**, where each week represents one
+incremental milestone. Every week delivers a **usable version of the game**.
 
-| Week | Increment | Status |
-|----|---------|--------|
-| Week 1 | Skateboard – Project Foundation | ✅ Completed |
-| Week 2 | Bicycle – Backend & Frontend Communication | ⏳ In progress |
-| Week 3 | Motorcycle – Playable Browser Version | ⏳ Planned |
-| Week 4 | Car – Polishing & Enhancements | ⏳ Planned |
+| Week | Increment | Focus | Status |
+|----|---------|--------|--------|
+| Week 1 | 🛹 Skateboard | Playable terminal game (core logic) | ✅ Completed |
+| Week 2 | 🛴 Scooter | Minimal web integration (HTML form + backend) | ⏳ In progress |
+| Week 3 | 🚲 Bicycle | Full web gameplay (HTML, CSS, JS) | ⏳ Planned |
+| Week 4 | 🏍️ Motorcycle | Improved UX and interaction | ⏳ Planned |
+| Week 5 | 🚗 Car | Polishing & enhancements | ⏳ Planned |
 
 ---
 
 ## Repository Structure
 
 - **README.md**  
-  Technical overview, rules, setup instructions
+  Technical overview, rules, and setup instructions
 
 - **Issues**  
-  Weekly milestones and planning
+  Weekly milestones and project planning
 
 - **Wiki**  
   Methodology, learning process, and design decisions
@@ -58,14 +62,15 @@ Project progress is managed using **GitHub Issues**, where each week represents 
 
 ## Wiki Structure
 
-The Wiki is organized as follows:
+The Wiki is organized to reflect the incremental delivery approach:
 
 - **Home** – project overview and navigation (this page)
-- **Incremental Development** – Skateboard → Car explanation
-- **Week 1 – Console Game** – foundation and logic (🛹 **playable terminal**)
-- **Week 2 – Web Preparation** – Javalin integration (🚲 **basic web gameplay**)
-- **Week 3 – Browser Version** – playable web game (🏍️ **full gameplay**)
-- **Week 4 – Polishing & Deployment** – final improvements (🚗 **enhanced experience**)
+- **Incremental Development** – Skateboard → Car methodology explanation
+- **Week 1 – Console Game** – foundation and logic (🛹 playable terminal)
+- **Week 2 – Web Preparation** – Javalin integration (🛴 minimal web gameplay)
+- **Week 3 – Browser Version** – full web gameplay (🚲 playable web game)
+- **Week 4 – UX Improvements** – improved usability and interaction (🏍️ Motorcycle)
+- **Week 5 – Polishing & Deployment** – final features and optional deployment (🚗 enhanced experience)
 
 ---
 
@@ -75,8 +80,11 @@ The goal of this project is to demonstrate:
 - understanding of Java fundamentals
 - incremental software development
 - clean and maintainable code
-- ability to explain *what*, *how*, and *why* decisions were made
+- ability to explain *what*, *how*, and *why* design decisions were made
+
+The project scope is intentionally limited to ensure clarity and reliability within
+a pass/fail evaluation context.
 
 ---
 
-_Last updated: 18.01.2026_
+_Last updated: 19.01.2026_
