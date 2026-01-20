@@ -3,7 +3,7 @@
 Welcome to the Wiki of **ipro-Wordle**, an *Individuelles Softwareprojekt (ipro)*
 developed as part of the FHNW Computer Science program.
 
-This Wiki documents the **methodology, planning, and incremental development**
+This Wiki documents the **methodology, planning **
 of the project, following the *Skateboard → Car* model.
 
 ---
