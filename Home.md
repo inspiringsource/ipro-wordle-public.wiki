@@ -19,13 +19,12 @@ of the project, following the *Skateboard → Car* model.
 
 - **ipro-Wordle – Project Wiki** – main overview and roadmap
 - **Incremental Development** – explanation of the Skateboard → Car model
-- **Week 1 – Console Game** – playable terminal version
-- **Week 2 – Web Preparation** – minimal web integration
+- **Week 1 – Console Game** – playable terminal version ✅
+- **Week 2 – Web Preparation** – minimal web integration ⏳
 - **Week 3 – Browser Version** – full web gameplay
 - **Week 4 – UX Improvements** – interaction and usability
 - **Week 5 – Polishing & Deployment** – final refinements
 
 ---
 
-For technical details, setup instructions, and architecture, see the **README.md**
-in the repository.
+For technical details, setup instructions, and architecture, see **[Frontend & Backend Technology Overview](./Frontend-&-Backend-Technology-Overview)**  
