@@ -1,4 +1,4 @@
-# Project Overview
+# Technology Overview
 
 The main idea was to separate the **game logic**, the **web server**, and the **frontend**, so that each part has a clear responsibility.
 
