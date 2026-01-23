@@ -43,3 +43,6 @@ src/main/
     │  └─ 5_letter_words.txt
     └─ public/
        └─ index.html
+ │
+pom.xml
+```
