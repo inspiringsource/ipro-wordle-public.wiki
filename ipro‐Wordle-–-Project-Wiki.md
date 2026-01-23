@@ -84,7 +84,3 @@ The goal of this project is to demonstrate:
 
 The project scope is intentionally limited to ensure clarity and reliability within
 a pass/fail evaluation context.
-
----
-
-_Last updated: 23.01.2026_
