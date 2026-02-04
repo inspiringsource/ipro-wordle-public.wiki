@@ -22,8 +22,8 @@ of the project, following the *Skateboard → Car* model.
 - **Week 1 – Console Game** – playable terminal version ✅
 - **Week 2 – Web Preparation** – minimal web integration ✅
 - **Week 3 – Browser Version** – full web gameplay ✅
-- **Week 4 – UX Improvements** – interaction and usability⏳
-- **Week 5 – Polishing & Deployment** – final refinements
+- **Week 4 – UX Improvements** – interaction and usability (Deployment)⏳
+- **Week 5 – Polishing & Presenation** – final refinements
 
 ---
 
