@@ -33,18 +33,99 @@ The project started as a console application and was later extended to a small w
 
 ## Project Structure
 
-```text
-src/main/
- ├─ java/app/
- │  ├─ Main.java      (game logic, console version)
- │  └─ WebApp.java    (web server using Javalin)
- └─ resources/
-    ├─ data/
-    │  └─ 5_letter_words.txt
-    └─ public/
-       └─ index.html
-
-pom.xml
+```tree
+.
+├── Dockerfile
+├── Presentation
+│   └── ipro25HS-Presentation.pdf
+├── README.md
+├── data
+│   ├── 1000-most-common-german-words.txt
+│   ├── German-words-1600000-words-multilines.json
+│   ├── Helper.class
+│   ├── Helper.java
+│   ├── README-Helper.md
+│   └── words_v1
+├── dependency-reduced-pom.xml
+├── docs
+│   └── methodology.md
+├── ipro-Merkblatt_Studierende.pdf
+├── ipro-Wordle.pdf
+├── myImages
+│   ├── Javalin_HelloWorld.png
+│   ├── backend_revision.JPG
+│   ├── basicFrontend.png
+│   ├── basicFrontend02.png
+│   ├── logic_draft.jpg
+│   ├── mvp.png
+│   ├── restart_logic.JPG
+│   ├── web_app_logic.jpg
+│   └── win_game.png
+├── pom.xml
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── app
+│   │   │       ├── Dictionary.java
+│   │   │       ├── Main.java
+│   │   │       └── WebApp.java
+│   │   └── resources
+│   │       ├── data
+│   │       │   ├── 5_letter_common_words.txt
+│   │       │   ├── 5_letter_words.txt
+│   │       │   └── 5_letter_wordsv2.txt
+│   │       └── public
+│   │           ├── css
+│   │           │   ├── styles.css
+│   │           │   └── styles.scss
+│   │           ├── index.html
+│   │           └── js
+│   │               └── app.js
+│   └── test
+│       └── java
+│           └── app
+│               └── MainTest.java
+└── target
+    ├── classes
+    │   ├── app
+    │   │   ├── Dictionary.class
+    │   │   ├── Main.class
+    │   │   └── WebApp.class
+    │   ├── data
+    │   │   ├── 5_letter_common_words.txt
+    │   │   ├── 5_letter_words.txt
+    │   │   └── 5_letter_wordsv2.txt
+    │   └── public
+    │       ├── css
+    │       │   ├── styles.css
+    │       │   └── styles.scss
+    │       ├── index.html
+    │       └── js
+    │           └── app.js
+    ├── generated-sources
+    │   └── annotations
+    ├── generated-test-sources
+    │   └── test-annotations
+    ├── maven-archiver
+    │   └── pom.properties
+    ├── maven-status
+    │   └── maven-compiler-plugin
+    │       ├── compile
+    │       │   └── default-compile
+    │       │       ├── createdFiles.lst
+    │       │       └── inputFiles.lst
+    │       └── testCompile
+    │           └── default-testCompile
+    │               ├── createdFiles.lst
+    │               └── inputFiles.lst
+    ├── original-wordle-1.0-SNAPSHOT.jar
+    ├── surefire-reports
+    │   ├── TEST-app.MainTest.xml
+    │   └── app.MainTest.txt
+    ├── test-classes
+    │   └── app
+    │       └── MainTest.class
+    └── wordle-1.0-SNAPSHOT.jar
 ```
 
 ⸻
