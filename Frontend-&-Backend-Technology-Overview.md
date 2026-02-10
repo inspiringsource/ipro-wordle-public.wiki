@@ -144,7 +144,7 @@ Responsible only for rendering the user interface and sending requests to the ba
 
 Backend Logic & Data Flow
 
-<details open>
+<details>
 <summary>Backend logic and request handling</summary>
 
 
