@@ -43,7 +43,7 @@ incremental milestone. Every week delivers a **usable version of the game**.
 | Week 2 | 🛴 Scooter | Minimal web integration (HTML form + backend) | ✅ Completed |
 | Week 3 | 🚲 Bicycle | Full web gameplay (HTML, CSS, JS) | ✅ Completed |
 | Week 4 | 🏍️ Motorcycle | Improved UX and interaction | ✅ Completed |
-| Week 5 | 🚗 Car | Polishing & enhancements | ⏳ In progress |
+| Week 5 | 🚗 Car | Polishing & enhancements | ✅ Completed |
 
 ---
 
