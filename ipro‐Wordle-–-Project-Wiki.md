@@ -80,6 +80,9 @@ The goal of this project is to demonstrate:
 - understanding of Java fundamentals
 - incremental software development
 - clean and maintainable code
+- experience with build and dependency management using **Maven**
+- development of a **frontend–backend architecture** using **Javalin**
+- ability to design and implement a complete web application including frontend (HTML, CSS, JavaScript) and backend (Java)
 - ability to explain *what*, *how*, and *why* design decisions were made
 
 The project scope is intentionally limited to ensure clarity and reliability within
